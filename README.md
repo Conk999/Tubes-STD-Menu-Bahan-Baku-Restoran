@@ -113,8 +113,8 @@ Tubes.exe        # Windows
 
 | Nama | NIM |
 |---|---|
-| _Nama anggota 1_ | _NIM_ |
-| _Nama anggota 2_ | _NIM_ |
+| _mochammad dzikri abbas_ | _103012500052_ |
+| _Fauzan Yusuf Habibie_ | _103012500302_ |
 
 **Mata kuliah:** Struktur Data
 **Kampus:** Telkom University
